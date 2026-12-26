@@ -1,0 +1,19 @@
+
+# Private configuration and credentials
+/config/cons.php
+/config/gemini.php
+/config/openai.php
+.env
+.env.*
+
+# Database backups
+*.sql
+
+# Logs
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

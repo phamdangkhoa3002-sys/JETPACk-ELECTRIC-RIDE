@@ -1,0 +1,2 @@
+# The PHP endpoint is intentionally accessible; block directory listing.
+Options -Indexes
